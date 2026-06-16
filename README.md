@@ -1,4 +1,6 @@
 ## Hi there 👋
+Chat with my agent if you want : https://huggingface.co/spaces/MoAbdelrahman/personal_conversation
+or easir chat with the real me : Mohammed.heliel05@eng-st.cu.edu.eg
 
 <!--
 **MoAbdelrahman1/MoAbdelrahman1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
